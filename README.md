@@ -29,34 +29,6 @@ Practice environment so I don't break real sites:
 ### Case Studies (`/case-studies`)
 Real migration scenarios I'm practicing (coming soon)
 
-## Learning Path
-
-**Week 1: Database Fundamentals** ✅
-- WordPress database structure
-- mysqldump and mysql commands
-- Serialized data problem
-- Professional extraction workflow
-
-**Week 2: Legacy Hosting** (in progress)
-- cPanel deep dive
-- FTP/SFTP file transfers
-- Shared hosting limitations
-
-**Week 3: AWS Database Services**
-- RDS setup and configuration
-- Database migration with DMS
-- Secrets Manager for credentials
-
-**Week 4: Migration Techniques**
-- Search-replace with WP-CLI
-- DNS cutover strategies
-- Testing and verification
-
-**Week 5: Production WordPress on AWS**
-- EC2 + RDS architecture
-- CloudFront CDN setup
-- S3 for media offloading
-
 ## Tech Stack
 
 - WordPress 6.9+
