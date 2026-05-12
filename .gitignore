@@ -1,0 +1,26 @@
+# Backups
+backups/
+*.sql
+*.sql.gz
+
+# Docker volumes
+docker-lab/mysql-data/
+docker-lab/wordpress-data/
+
+# Extracted files
+extractions/
+wp-content-backup/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
