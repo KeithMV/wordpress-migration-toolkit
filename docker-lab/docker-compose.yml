@@ -2,6 +2,9 @@
 # - WordPress (Apache + PHP) on one server
 # - MySQL database on the same server (here separated for visibility)
 # - phpMyAdmin so you can inspect the database visually
+#
+# NOTE: These passwords are for LOCAL DEVELOPMENT ONLY.
+# Never use these in production!
 
 services:
   # The MySQL database - this is where ALL site data lives
@@ -9,6 +12,7 @@ services:
     image: mysql:8.0
     restart: unless-stopped
     environment:
+      # LOCAL DEV PASSWORDS - DO NOT USE IN PRODUCTION
       MYSQL_ROOT_PASSWORD: rootpassword
       MYSQL_DATABASE: wordpress
       MYSQL_USER: wpuser

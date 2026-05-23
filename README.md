@@ -37,7 +37,3 @@ Real migration scenarios I'm practicing (coming soon)
 - Docker
 - Bash
 - AWS (RDS, EC2, S3, CloudFront)
-
-## Contact
-
-Keith Vose | kmvose@gmail.com | [GitHub](https://github.com/KeithMV)
